@@ -1,0 +1,86 @@
+# 分类 11：工具 / 办公 / 输入法 / 词典 / 安全 / VPN
+@class|11|tools|工具
+
+# 办公 / 协作 / 设计
+11500|腾讯文档|docs.qq.com
+11501|石墨文档|shimo.im
+11502|语雀|yuque.com
+11503|Notion|notion.so,notion.site
+11504|Evernote|evernote.com
+11505|印象笔记|yinxiang.com
+11506|OneNote|onenote.com
+11507|Trello|trello.com
+11508|Asana|asana.com
+11509|Jira|atlassian.com,atlassian.net,jira.com
+11510|Monday|monday.com
+11511|Airtable|airtable.com
+11512|Figma|figma.com,figstatic.com
+11513|Canva|canva.com,canva.cn
+11514|Adobe|adobe.com,adobelogin.com,typekit.net
+11515|Autodesk|autodesk.com
+11516|剪映|capcut.com,capcut.cn,jianying.com
+11517|美图秀秀|meitu.com,meipai.com
+11518|稿定设计|gaoding.com
+11519|创客贴|chuangkit.com
+
+# 远程控制
+11520|ToDesk|todesk.com
+11521|RustDesk|rustdesk.com
+
+# 输入法 / 词典 / 翻译
+11522|搜狗输入法|pinyin.sogou.com,shurufa.sogou.com
+11523|讯飞输入法|iflytek.com,xfyun.cn
+11524|百度输入法|shurufa.baidu.com,imes.baidu.com
+11525|有道词典|dict.youdao.com,youdao.com
+11526|金山词霸|iciba.com
+11527|欧路词典|eudic.net
+11528|百度翻译|fanyi.baidu.com
+11529|DeepL|deepl.com
+11530|Google 翻译|translate.google.com
+11531|Grammarly|grammarly.com
+
+# 密码管理 / 安全
+11532|1Password|1password.com
+11533|Bitwarden|bitwarden.com
+11534|LastPass|lastpass.com
+11542|火绒安全|huorong.cn
+11543|卡巴斯基|kaspersky.com
+11544|Avast|avast.com
+11545|Norton|norton.com
+11546|McAfee|mcafee.com
+
+# VPN / 网络工具
+11535|NordVPN|nordvpn.com
+11536|ExpressVPN|expressvpn.com
+11537|Surfshark|surfshark.com
+11538|ProtonVPN|protonvpn.com,proton.me
+11539|Mullvad|mullvad.net
+11540|Speedtest|speedtest.net,ookla.com
+11541|测速网|speedtest.cn
+11547|腾讯会议|meeting.tencent.com,meeting.qq.com
+11548|Google Meet|meet.google.com
+11549|Webex|webex.com
+11550|Google Docs|docs.google.com
+11551|Patreon|patreon.com
+11552|Docker|docker.com
+11553|Kubernetes|kubernetes.io
+11554|npm|npmjs.com
+11555|PyPI|pypi.org
+11556|PyTorch|pytorch.org
+11557|TensorFlow|tensorflow.org
+11558|Terraform|terraform.io
+11559|Akamai|akamai.com
+11560|Fastly|fastly.com
+11561|Apache|apache.org
+11562|WiFi万能钥匙|51y5.net,ttwifi.net
+11563|小爱音箱|ai.xiaomi.com,mina.mi.com
+11564|萤石云|ys7.com
+11565|Miro|miro.com
+11566|Loom|loom.com
+11567|Zapier|zapier.com
+11568|Todoist|todoist.com
+11569|Obsidian|obsidian.md
+11570|Linear|linear.app
+11571|Calendly|calendly.com
+11572|Bitdefender|bitdefender.com
+11573|Malwarebytes|malwarebytes.com

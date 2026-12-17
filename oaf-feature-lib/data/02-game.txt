@@ -1,0 +1,85 @@
+# 分类 2：游戏
+@class|2|game|游戏
+
+# 国内游戏
+2001|王者荣耀|pvp.qq.com,game.qq.com,wzry.qq.com
+2002|和平精英|gp.qq.com,pubgm.qq.com
+2003|英雄联盟|lol.qq.com,leagueoflegends.com,lpl.qq.com
+2004|穿越火线|cf.qq.com
+2005|欢乐斗地主|huanle.qq.com,doudizhu.qq.com
+2006|梦幻西游|xyq.163.com,my.163.com
+2007|明日之后|mrzh.163.com,lifeaftergame.com
+2008|QQ飞车|speed.qq.com,speedm.qq.com
+2010|开心消消乐|happyelements.com,happyelements.cn
+2014|第五人格|id5.163.com,identity-v.com
+2015|我的世界|minecraft.net,mojang.com,mc.163.com,minecraftservices.com
+2017|炉石传说|hearthstone.com
+2023|原神|yuanshen.com,genshinimpact.com,ys.mihoyo.com
+2027|英雄联盟手游|wildrift.qq.com,wildrift.com
+2028|迷你世界|mini1.cn
+2041|光遇|thatgamecompany.com,sky.thatgamecompany.com
+2050|网易UU加速器|uu.163.com
+2051|腾讯加速器|m.acc.qq.com,acc.qq.com
+2054|迅游加速器|xunyou.com,xunyou.mobi
+2059|小黑盒|xiaoheihe.cn,max-c.com
+2068|4399游戏|4399.com
+2069|7k7k游戏|7k7k.com
+2070|17173游戏|17173.com
+2071|37网游|37.com
+2072|游民星空|gamersky.com
+2073|游侠网|ali213.net
+2082|战舰世界|wows.360.cn,worldofwarships.com
+2083|坦克世界|wot.360.cn,worldoftanks.com
+2099|恋与深空|papegames.com,papegames.cn,loveanddeepspace.com
+2100|元梦之星|ymzx.qq.com
+2109|地下城与勇士|dnf.qq.com
+2528|率土之滨|stzb.163.com
+2529|天涯明月刀|wuxia.qq.com
+2530|阴阳师|yys.163.com,onmyoji.com
+2531|蛋仔派对|egg.163.com,eggy.party
+2532|崩坏3|bh3.com,honkaiimpact3.com
+2533|绝区零|zenlesszonezero.com
+2534|鸣潮|wutheringwaves.com
+2535|无限暖暖|infinitynikki.com
+2536|明日方舟|arknights.com,hypergryph.com
+2537|剑网3|jx3.xoyo.com,xoyo.com,seasun.com
+2538|永劫无间|naraka.163.com,narakabladepoint.com
+2539|逆水寒|nsh.163.com
+2540|米哈游|mihoyo.com,hoyoverse.com
+2541|崩坏星穹铁道|hsr.hoyoverse.com
+2542|莉莉丝游戏|lilith.com,lilithgames.com
+2543|库洛游戏|kurogame.com,kurogames.com
+2544|完美世界|wanmei.com,pwrd.com
+2545|盛趣游戏|sdo.com,shengqugames.com
+2546|巨人网络|ztgame.com
+2547|WeGame|wegame.com,wegame.com.cn
+2548|TapTap|taptap.com,taptap.cn,tapimg.com
+2549|九游|9game.cn
+2550|3DM|3dmgame.com
+
+# 国际游戏 / 平台
+2500|Steam|steampowered.com,steamstatic.com,steamcommunity.com,steamcontent.com,steam-chat.com,steamchina.com
+2501|Epic Games|epicgames.com,unrealengine.com,fortnite.com,easyanticheat.net,epicgames.dev
+2502|PlayStation|playstation.com,playstation.net,sonyentertainmentnetwork.com
+2503|Xbox|xbox.com,xboxlive.com,xboxservices.com
+2504|Nintendo|nintendo.com,nintendo.net,nintendoswitch.com
+2505|Roblox|roblox.com,robloxcdn.com,rbxcdn.com
+2506|Riot Games|riotgames.com,riotcdn.net,valorant.com,playvalorant.com
+2507|暴雪战网|battle.net,blizzard.com,blizzard.net
+2508|EA|www.ea.com,accounts.ea.com,api.ea.com,origin.com,eaassets-a.akamaihd.net,battlefield.com,thesims.com
+2509|Ubisoft|ubisoft.com,ubisoftconnect.com,ubi.com
+2510|GOG|gog.com,gog-statics.com
+2511|itch.io|itch.io,itch.zone
+2512|PUBG|pubg.com,pubgmobile.com,pubgcorp.com,krafton.com
+2513|使命召唤|callofduty.com,activision.com
+2514|Rockstar|rockstargames.com
+2515|Supercell|supercell.com,clashofclans.com,brawlstars.com,clashroyale.com,hayday.com
+2516|Pokemon GO|pokemongo.com,niantic.com,nianticlabs.com
+2517|Mobile Legends|mobilelegends.com,moonton.com
+2518|Free Fire|freefire.com,garena.com
+2519|Among Us|innersloth.com,amongus.com
+2520|Candy Crush|king.com,candycrush.com,candycrushsaga.com
+2521|Arena of Valor|arenaofvalor.com
+2522|Dota 2|dota2.com,dota2.com.cn
+2523|CS2|counter-strike.net,valvesoftware.com
+2524|Apex Legends|apexlegends.com

@@ -1,0 +1,16 @@
+# 分类 16：邮箱 / 邮件服务
+@class|16|email|邮箱
+
+16500|Gmail|mail.google.com,gmail.com,googlemail.com
+16501|Outlook|outlook.com,outlook.office.com,outlook.live.com,hotmail.com
+16502|Proton Mail|protonmail.com
+16503|QQ邮箱|mail.qq.com
+16504|网易邮箱|mail.163.com,mail.126.com
+16505|Yahoo Mail|mail.yahoo.com
+16506|Zoho Mail|zoho.com,zohomail.com
+16507|Mail.ru|mail.ru,bk.ru,inbox.ru
+16508|GMX|gmx.com,gmx.net
+16509|腾讯企业邮箱|exmail.qq.com
+16510|阿里邮箱|mail.aliyun.com
+16511|Fastmail|fastmail.com
+16512|AOL Mail|aol.com

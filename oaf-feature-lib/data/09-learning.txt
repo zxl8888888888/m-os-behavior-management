@@ -1,0 +1,49 @@
+# 分类 9：教育 / 学习 / 文档资料
+@class|9|learning|教育
+
+# 国内教育
+9001|学而思|xueersi.com,100tal.com,xesimg.com
+9010|新东方|xdf.cn,koolearn.com
+9030|猿辅导|yuanfudao.com,yfd.com
+9040|作业帮|zuoyebang.com,zybang.com
+9500|有道精品课|ke.youdao.com
+9501|中国大学MOOC|icourse163.org
+9502|慕课网|imooc.com
+9503|腾讯课堂|ke.qq.com
+9504|网易云课堂|study.163.com
+9505|学堂在线|xuetangx.com
+9511|扇贝|shanbay.com
+9512|百词斩|baicizhan.com
+9513|流利说|liulishuo.com
+9514|51Talk|51talk.com
+9515|VIPKID|vipkid.com
+9516|沪江|hujiang.com
+9517|粉笔|fenbi.com
+9518|中公教育|offcn.com
+9519|华图教育|huatu.com
+9520|考研帮|kaoyan.com
+9521|超星学习通|chaoxing.com,xuexitong.com
+9522|中国知网|cnki.net
+9523|万方数据|wanfangdata.com.cn
+9524|维普|cqvip.com
+9525|百度文库|wenku.baidu.com
+9526|道客巴巴|doc88.com
+9527|豆丁网|docin.com
+9528|原创力文档|book118.com
+9529|学科网|zxxk.com
+9530|菁优网|jyeoo.com
+9531|网易公开课|open.163.com
+9532|TED|ted.com
+9533|学习强国|xuexi.cn
+9534|得到|dedao.cn,igetget.com
+9535|Skillshare|skillshare.com
+9536|MasterClass|masterclass.com
+9537|Codecademy|codecademy.com
+9538|freeCodeCamp|freecodecamp.org
+
+# 国际教育
+9506|Coursera|coursera.org
+9507|edX|edx.org
+9508|Udemy|udemy.com,udemycdn.com
+9509|Khan Academy|khanacademy.org,kastatic.org,kasandbox.org
+9510|Duolingo|duolingo.com,duolingo.cn

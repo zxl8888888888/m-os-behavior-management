@@ -1,0 +1,39 @@
+# 分类 15：AI 大模型 / 生成式 AI
+@class|15|ai|AI应用
+
+15500|ChatGPT|chatgpt.com,openai.com,oaistatic.com
+15501|Claude|claude.ai,anthropic.com
+15502|Gemini|gemini.google.com,bard.google.com
+15503|Microsoft Copilot|copilot.microsoft.com,copilot.com
+15504|Perplexity|perplexity.ai
+15505|Midjourney|midjourney.com
+15506|Character.AI|character.ai
+15507|Hugging Face|huggingface.co,hf.co
+15508|Grok|grok.com
+15509|DeepSeek|deepseek.com,deepseek.ai
+15510|豆包|doubao.com
+15511|Kimi|kimi.com,moonshot.cn,moonshot.ai
+15512|通义千问|tongyi.aliyun.com,tongyi.com
+15513|文心一言|yiyan.baidu.com
+15514|智谱清言|zhipuai.cn,chatglm.cn
+15515|MiniMax|minimaxi.com,hailuoai.com
+15516|讯飞星火|xinghuo.xfyun.cn
+15517|腾讯元宝|yuanbao.tencent.com
+15518|百川智能|baichuan-ai.com
+15519|阶跃星辰|stepfun.com
+15520|Mistral|mistral.ai
+15521|Stability AI|stability.ai
+15522|Runway|runwayml.com
+15523|Suno|suno.com
+15524|Udio|udio.com
+15525|Poe|poe.com
+15526|Groq|groq.com
+15527|OpenRouter|openrouter.ai
+15528|Ollama|ollama.com
+15529|LM Studio|lmstudio.ai
+15530|Cursor|cursor.com,cursor.sh
+15531|GitHub Copilot|copilot.github.com
+15532|Meta AI|meta.ai
+15533|Sora|sora.com
+15534|Kling|klingai.com
+15535|ElevenLabs|elevenlabs.io

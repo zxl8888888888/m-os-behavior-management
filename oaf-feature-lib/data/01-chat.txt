@@ -1,0 +1,50 @@
+# 分类 1：聊天 / 社交
+# 语法：appid|应用名|域名规则（逗号分隔，最多 16 条，每条 <=31 字节）
+@class|1|chat|聊天
+
+# 国内
+1001|QQ|qq.com,qqmail.com,qpic.cn,gtimg.cn
+1002|微信|weixin.qq.com,wechat.com,weixin.com,servicewechat.com,wx.qq.com,weixinbridge.com
+1003|微博|weibo.com,weibo.cn,weibocdn.com,sinaimg.cn
+1004|陌陌|immomo.com,momo.com,momocdn.com
+1006|钉钉|dingtalk.com,dingtalkapps.com,dingtalk.net
+1007|Soul|soulapp.cn,soulapp.com
+1009|探探|tantanapp.com,tancdn.com,tantan.com
+1019|飞书|feishu.cn,larksuite.com,larkoffice.com,feishu.net
+1523|企业微信|work.weixin.qq.com,qy.weixin.qq.com,wxwork.com,wecom.qq.com
+
+# 国际
+1500|Telegram|telegram.org,t.me,telegram.me,tdesktop.com,telegram-cdn.org,cdn-telegram.org
+1501|WhatsApp|whatsapp.com,whatsapp.net,wa.me,whatsappbrand.com
+1502|Facebook|facebook.com,fbcdn.net,fb.com,facebook.net,fbsbx.com,messenger.com,m.me
+1503|Instagram|instagram.com,cdninstagram.com,instagr.am,ig.me
+1504|X|twitter.com,twimg.com,www.x.com,api.x.com,ads-twitter.com
+1505|Snapchat|snapchat.com,sc-cdn.net,snap.com
+1506|Discord|discord.com,discord.gg,discordapp.com,discordapp.net,discordcdn.com,discord.media
+1507|LINE|line.me,line-apps.com,line-scdn.net,linecorp.com,lin.ee
+1508|Viber|viber.com
+1509|Signal|signal.org,whispersystems.org,signal.art
+1510|Skype|skype.com,skype.net
+1511|Zoom|zoom.us,zoom.com,zoomgov.com
+1512|Microsoft Teams|teams.microsoft.com,teams.live.com,microsoftteams.com
+1513|Slack|slack.com,slack-edge.com,slack-msgs.com,slackb.com
+1514|Reddit|reddit.com,redd.it,redditmedia.com,redditstatic.com
+1515|Pinterest|pinterest.com,pinimg.com,pin.it
+1516|Threads|threads.net,threads.com
+1517|Bluesky|bsky.app,bsky.social,bsky.network
+1518|Mastodon|joinmastodon.org,mastodon.social,mastodon.online
+1519|Tumblr|tumblr.com
+1520|Quora|quora.com,quoracdn.net
+1521|VK|vk.com,vk.me,userapi.com,vk-cdn.net
+1522|OK.ru|ok.ru,odnoklassniki.ru,okcdn.ru
+1524|KakaoTalk|kakao.com,kakaocdn.net,kakaotalk.com
+1525|Clubhouse|clubhouse.com,clubhouseapi.com
+1526|Tinder|tinder.com,gotinder.com
+1527|Bumble|bumble.com
+1528|Grindr|grindr.com
+1529|Blued|blued.cn
+1530|Hinge|hinge.co
+1531|Zalo|zalo.me,zalo.vn
+1532|Truth Social|truthsocial.com
+1533|Gab|gab.com
+1534|最右|izuiyou.com

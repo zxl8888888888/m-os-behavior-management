@@ -1,0 +1,49 @@
+# 分类 12：新闻资讯 / 科技媒体
+@class|12|news|新闻资讯
+
+# 国内新闻 / 科技
+12500|今日头条|toutiao.com,toutiaoimg.com,bytedance.com
+12501|腾讯新闻|news.qq.com,new.qq.com
+12502|网易新闻|news.163.com,3g.163.com
+12503|新浪新闻|news.sina.com.cn
+12504|搜狐新闻|news.sohu.com
+12505|澎湃新闻|thepaper.cn
+12506|界面新闻|jiemian.com
+12507|财新网|caixin.com,caixinimg.com
+12508|第一财经|yicai.com
+12509|观察者网|guancha.cn
+12510|环球网|huanqiu.com
+12511|参考消息|cankaoxiaoxi.com
+12512|中国新闻网|chinanews.com.cn,chinanews.com
+12513|央视新闻|news.cctv.com
+12514|中国青年报|cyol.com
+12515|36氪|36kr.com
+12516|虎嗅|huxiu.com
+12517|IT之家|ithome.com
+12518|爱范儿|ifanr.com
+12519|快科技|mydrivers.com
+
+# 国际新闻 / 科技
+12520|CNN|cnn.com
+12521|纽约时报|nytimes.com
+12522|卫报|theguardian.com,guim.co.uk
+12523|路透社|reuters.com,reutersmedia.net
+12524|美联社|apnews.com
+12525|彭博社|bloomberg.com,bloomberg.net
+12526|华尔街日报|wsj.com
+12527|华盛顿邮报|washingtonpost.com
+12528|福布斯|forbes.com
+12529|The Verge|theverge.com
+12530|TechCrunch|techcrunch.com
+12531|Wired|wired.com
+12532|Ars Technica|arstechnica.com
+12533|Engadget|engadget.com
+12534|Hacker News|news.ycombinator.com,ycombinator.com
+12535|少数派|sspai.com
+12536|光明网|gmw.cn
+12537|中国日报|chinadaily.com.cn
+12538|新京报|bjnews.com.cn
+12539|南方周末|infzm.com
+12540|钛媒体|tmtpost.com
+12541|雷锋网|leiphone.com
+12542|机器之心|jiqizhixin.com

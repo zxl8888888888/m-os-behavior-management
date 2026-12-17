@@ -1,0 +1,38 @@
+# 分类 5：音乐 / 音频
+@class|5|music|音乐
+
+# 国内音乐
+5001|网易云音乐|music.163.com,music.126.net
+5002|QQ音乐|qqmusic.qq.com,y.qq.com,music.qq.com
+5003|酷狗音乐|kugou.com,kgimg.com
+5004|酷我音乐|kuwo.cn
+5005|喜马拉雅|ximalaya.com
+5008|音悦台|yinyuetai.com
+5009|豆瓣FM|douban.fm
+5010|唱吧|changba.com
+5012|懒人听书|lrts.me
+5514|蜻蜓FM|qingting.fm,qtfm.cn
+5515|荔枝FM|lizhi.fm,lizhifm.com
+5516|咪咕音乐|music.migu.cn
+5517|全民K歌|kg.qq.com
+5518|5sing|5sing.com
+5519|汽水音乐|qishui.com
+5520|Audiomack|audiomack.com
+5521|Mixcloud|mixcloud.com
+5522|Qobuz|qobuz.com
+
+# 国际音乐 / 播客
+5500|Spotify|spotify.com,spotifycdn.com
+5501|Apple Music|music.apple.com
+5502|YouTube Music|music.youtube.com
+5503|SoundCloud|soundcloud.com,sndcdn.com
+5504|Deezer|deezer.com,dzcdn.net
+5505|Tidal|tidal.com
+5506|Amazon Music|music.amazon.com
+5507|Pandora|pandora.com
+5508|Audible|audible.com
+5509|iHeartRadio|iheart.com,iheartradio.com
+5510|Shazam|shazam.com
+5511|Last.fm|last.fm
+5512|Bandcamp|bandcamp.com,bcbits.com
+5513|Napster|napster.com

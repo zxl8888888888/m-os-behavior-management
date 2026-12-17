@@ -1,0 +1,70 @@
+# 分类 4：购物 / 电商
+@class|4|shopping|购物
+
+# 国内电商
+4001|淘宝/天猫|taobao.com,tmall.com,alicdn.com,tbcdn.cn
+4002|京东|jd.com,360buyimg.com,jdcdn.com
+4003|唯品会|vip.com,vipshop.com,vipstatic.com
+4004|拼多多|pinduoduo.com,yangkeduo.com,pddpic.com
+4005|蘑菇街|mogujie.com,mogucdn.com
+4006|苏宁易购|suning.com,suning.cn
+4007|当当网|dangdang.com
+4008|1号店|yhd.com
+4009|朴朴超市|pupumall.com,pupuapi.com
+4012|闲鱼|goofish.com,2.taobao.com
+4013|叮咚买菜|ddxq.mobi,100.me
+4014|小米有品|youpin.mi.com
+4015|微店|weidian.com
+4017|H&M|hm.com
+4019|什么值得买|smzdm.com
+4021|转转|zhuanzhuan.com,zhuanstatic.com
+4022|网易严选|you.163.com,yanxuan.com
+4024|考拉海购|kaola.com
+4025|宜家|ikea.com,ikea.cn
+4029|洋码头|ymatou.com
+4035|有货|yoho.cn,yohobuy.com
+4036|得物|dewu.com,poizon.com
+4040|国美|gome.com.cn,gome.com
+4041|酒仙网|jiuxian.com
+4052|1688|1688.com
+4053|亚马逊|amazon.com,amazon.cn,amazon.co.jp,amazon.de,amazon.co.uk,amazon.fr,amazon.it,amazon.es,amazon.ca,amazon.com.au,amazon.in,amazon.com.br,amazon.com.mx,media-amazon.com,amazonpay.com
+4054|Lazada|lazada.com,lazada.sg,lazada.co.id,lazada.com.my,lazada.ph,lazada.co.th,lazada.vn,slatic.net
+4055|抖音商城|ecombdimg.com,jinritemai.com
+4524|聚美优品|jumei.com
+4525|盒马|freshippo.com
+4526|快手小店|kwaishop.com
+4527|Yami|yamibuy.com
+4528|Weee|sayweee.com
+4529|京东到家|jddj.com
+4530|爱回收|aihuishou.com
+4531|瓜子二手车|guazi.com
+4532|识货|shihuo.cn
+4533|Macy's|macys.com
+4534|Lowe's|lowes.com
+4535|Zalando|zalando.com
+
+# 国际电商
+4500|eBay|ebay.com,ebay.co.uk,ebay.de,ebay.fr,ebay.it,ebay.es,ebay.ca,ebay.com.au,ebayimg.com,ebaystatic.com
+4501|Walmart|walmart.com,walmartimages.com
+4502|Target|target.com
+4503|Best Buy|bestbuy.com
+4504|Costco|costco.com
+4505|Etsy|etsy.com,etsystatic.com
+4506|Temu|temu.com
+4507|SHEIN|shein.com,sheincdn.com
+4508|Wish|wish.com
+4509|Shopee|shopee.com,shopee.sg,shopee.co.id,shopee.com.my,shopee.ph,shopee.co.th,shopee.vn,shopee.com.br,shopee.tw
+4510|AliExpress|aliexpress.com
+4511|阿里巴巴国际站|alibaba.com
+4512|Rakuten|rakuten.com,rakuten.co.jp,rakuten.de,rakuten.fr
+4513|Mercado Libre|mercadolibre.com,mercadolivre.com.br,mercadolibre.com.ar,mercadolibre.com.mx,mercadolibre.com.co,mercadolibre.cl,mercadolibre.com.pe,mlstatic.com
+4514|Flipkart|flipkart.com,flixcart.com
+4515|Newegg|newegg.com
+4516|Home Depot|homedepot.com
+4517|Nike|nike.com
+4518|Adidas|adidas.com
+4519|优衣库|uniqlo.com
+4520|Zara|zara.com
+4521|Sephora|sephora.com,sephora.cn
+4522|Wayfair|wayfair.com
+4523|ASOS|asos.com

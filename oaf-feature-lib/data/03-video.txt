@@ -1,0 +1,77 @@
+# 分类 3：视频 / 短视频 / 直播
+@class|3|video|视频
+
+# 国内视频
+3001|抖音|douyin.com,douyincdn.com,douyinpic.com,douyinvod.com,douyinstatic.com,amemv.com,snssdk.com,iesdouyin.com
+3004|爱奇艺|iqiyi.com,qiyi.com,iqiyiimg.com,71edge.com
+3006|斗鱼|douyu.com,douyucdn.cn
+3008|虎牙直播|huya.com
+3010|小红书|xiaohongshu.com,xhscdn.com,xhslink.com
+3014|哔哩哔哩|bilibili.com,bilivideo.com,hdslb.com,b23.tv,biliapi.net,biligame.com,bilibili.tv
+3016|芒果TV|mgtv.com,hitv.com
+3017|西瓜视频|ixigua.com,xiguavideo.com
+3020|咪咕视频|miguvideo.com,migu.cn
+3022|人人视频|rr.tv,rrmj.tv
+3023|央视频|cntv.cn,cctv.com,yangshipin.cn
+3024|优酷|youku.com,ykimg.com
+3026|风行视频|funshion.com
+3029|酷狗短酷|bssdl.kugou.com
+3030|酷狗直播|fanxing.kugou.com,rt-m.kugou.com
+3084|六间房|v.6.cn
+3089|华数TV|wasu.cn
+3094|南瓜电影|vcinema.cn
+3110|乐视视频|www.le.com,letv.com
+3113|酷6网|ku6.com
+3114|新浪视频|video.sina.com.cn
+3121|梨视频|pearvideo.com
+3516|腾讯视频|v.qq.com,video.qq.com
+3517|快手|kuaishou.com,kwaicdn.com,gifshow.com,kwai.com,yximgs.com
+3518|搜狐视频|tv.sohu.com,tv.itc.cn
+3519|PPTV|pptv.com
+3520|暴风影音|baofeng.com
+3521|AcFun|acfun.cn,acfun.com
+3522|土豆|tudou.com
+3523|微视|weishi.qq.com,weishi.com
+3524|好看视频|haokan.baidu.com,haokan.com
+3525|全民小视频|quanmin.baidu.com
+3526|秒拍|miaopai.com
+3527|花椒直播|huajiao.com
+3528|映客直播|inke.cn
+3529|YY直播|yy.com,yystatic.com
+3530|企鹅电竞|egame.qq.com
+3531|网易CC|cc.163.com
+3532|Bigo Live|bigo.tv,bigo.sg
+3533|17LIVE|17.live,17app.co
+3534|LiveMe|liveme.com
+3535|Nimo TV|nimo.tv
+3536|Trovo|trovo.live
+3537|DLive|dlive.tv
+3538|Vevo|vevo.com
+3539|Plex|plex.tv
+3540|韩剧TV|hanju.koudaibaobao.com,koudaibaobao.com
+3541|1905电影|1905.com
+3542|抖音火山版|huoshan.com
+3543|皮皮虾|pipix.com
+3544|Tubi|tubitv.com
+3545|iQIYI国际|iq.com
+3546|WeTV|wetv.vip
+3547|Viu|viu.com
+
+# 国际视频
+3500|YouTube|youtube.com,youtu.be,ytimg.com,googlevideo.com,youtube-nocookie.com
+3501|Netflix|netflix.com,nflxvideo.net,nflximg.net,nflxext.com,nflxso.net,netflix.net
+3502|TikTok|tiktok.com,tiktokcdn.com,tiktokv.com,muscdn.com,musical.ly,byteoversea.com,ibytedtos.com
+3503|Prime Video|primevideo.com,amazonvideo.com,aiv-cdn.net
+3504|Disney+|disneyplus.com,disneystreaming.com,dssott.com,bamgrid.com
+3505|Hulu|hulu.com,huluim.com,hulustream.com
+3506|HBO Max|hbomax.com,hbomaxcdn.com
+3507|Paramount+|paramountplus.com,cbsivideo.com
+3508|Peacock|peacocktv.com
+3509|Apple TV+|tv.apple.com
+3510|Twitch|twitch.tv,ttvnw.net,jtvnw.net,twitchcdn.net,ext-twitch.tv
+3511|Dailymotion|dailymotion.com,dmcdn.net,dm-event.net
+3512|Crunchyroll|crunchyroll.com,crunchyrollsvc.com,vrv.co
+3513|Rumble|rumble.com
+3514|Odysee|odysee.com,lbry.tv
+3515|Kick|kick.com
+3098|Vimeo|vimeo.com,vimeocdn.com

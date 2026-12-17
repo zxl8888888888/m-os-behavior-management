@@ -1,0 +1,888 @@
+class_id,class_name,appid,app_name,patterns
+1,聊天,1001,QQ,qq.com qqmail.com qpic.cn gtimg.cn
+1,聊天,1002,微信,weixin.qq.com wechat.com weixin.com servicewechat.com wx.qq.com weixinbridge.com
+1,聊天,1003,微博,weibo.com weibo.cn weibocdn.com sinaimg.cn
+1,聊天,1004,陌陌,immomo.com momo.com momocdn.com
+1,聊天,1006,钉钉,dingtalk.com dingtalkapps.com dingtalk.net
+1,聊天,1007,Soul,soulapp.cn soulapp.com
+1,聊天,1009,探探,tantanapp.com tancdn.com tantan.com
+1,聊天,1019,飞书,feishu.cn larksuite.com larkoffice.com feishu.net
+1,聊天,1523,企业微信,work.weixin.qq.com qy.weixin.qq.com wxwork.com wecom.qq.com
+1,聊天,1500,Telegram,telegram.org t.me telegram.me tdesktop.com telegram-cdn.org cdn-telegram.org
+1,聊天,1501,WhatsApp,whatsapp.com whatsapp.net wa.me whatsappbrand.com
+1,聊天,1502,Facebook,facebook.com fbcdn.net fb.com facebook.net fbsbx.com messenger.com m.me
+1,聊天,1503,Instagram,instagram.com cdninstagram.com instagr.am ig.me
+1,聊天,1504,X,twitter.com twimg.com www.x.com api.x.com ads-twitter.com
+1,聊天,1505,Snapchat,snapchat.com sc-cdn.net snap.com
+1,聊天,1506,Discord,discord.com discord.gg discordapp.com discordapp.net discordcdn.com discord.media
+1,聊天,1507,LINE,line.me line-apps.com line-scdn.net linecorp.com lin.ee
+1,聊天,1508,Viber,viber.com
+1,聊天,1509,Signal,signal.org whispersystems.org signal.art
+1,聊天,1510,Skype,skype.com skype.net
+1,聊天,1511,Zoom,zoom.us zoom.com zoomgov.com
+1,聊天,1512,Microsoft Teams,teams.microsoft.com teams.live.com microsoftteams.com
+1,聊天,1513,Slack,slack.com slack-edge.com slack-msgs.com slackb.com
+1,聊天,1514,Reddit,reddit.com redd.it redditmedia.com redditstatic.com
+1,聊天,1515,Pinterest,pinterest.com pinimg.com pin.it
+1,聊天,1516,Threads,threads.net threads.com
+1,聊天,1517,Bluesky,bsky.app bsky.social bsky.network
+1,聊天,1518,Mastodon,joinmastodon.org mastodon.social mastodon.online
+1,聊天,1519,Tumblr,tumblr.com
+1,聊天,1520,Quora,quora.com quoracdn.net
+1,聊天,1521,VK,vk.com vk.me userapi.com vk-cdn.net
+1,聊天,1522,OK.ru,ok.ru odnoklassniki.ru okcdn.ru
+1,聊天,1524,KakaoTalk,kakao.com kakaocdn.net kakaotalk.com
+1,聊天,1525,Clubhouse,clubhouse.com clubhouseapi.com
+1,聊天,1526,Tinder,tinder.com gotinder.com
+1,聊天,1527,Bumble,bumble.com
+1,聊天,1528,Grindr,grindr.com
+1,聊天,1529,Blued,blued.cn
+1,聊天,1530,Hinge,hinge.co
+1,聊天,1531,Zalo,zalo.me zalo.vn
+1,聊天,1532,Truth Social,truthsocial.com
+1,聊天,1533,Gab,gab.com
+1,聊天,1534,最右,izuiyou.com
+2,游戏,2001,王者荣耀,pvp.qq.com game.qq.com wzry.qq.com
+2,游戏,2002,和平精英,gp.qq.com pubgm.qq.com
+2,游戏,2003,英雄联盟,lol.qq.com leagueoflegends.com lpl.qq.com
+2,游戏,2004,穿越火线,cf.qq.com
+2,游戏,2005,欢乐斗地主,huanle.qq.com doudizhu.qq.com
+2,游戏,2006,梦幻西游,xyq.163.com my.163.com
+2,游戏,2007,明日之后,mrzh.163.com lifeaftergame.com
+2,游戏,2008,QQ飞车,speed.qq.com speedm.qq.com
+2,游戏,2010,开心消消乐,happyelements.com happyelements.cn
+2,游戏,2014,第五人格,id5.163.com identity-v.com
+2,游戏,2015,我的世界,minecraft.net mojang.com mc.163.com minecraftservices.com
+2,游戏,2017,炉石传说,hearthstone.com
+2,游戏,2023,原神,yuanshen.com genshinimpact.com ys.mihoyo.com
+2,游戏,2027,英雄联盟手游,wildrift.qq.com wildrift.com
+2,游戏,2028,迷你世界,mini1.cn
+2,游戏,2041,光遇,thatgamecompany.com sky.thatgamecompany.com
+2,游戏,2050,网易UU加速器,uu.163.com
+2,游戏,2051,腾讯加速器,m.acc.qq.com acc.qq.com
+2,游戏,2054,迅游加速器,xunyou.com xunyou.mobi
+2,游戏,2059,小黑盒,xiaoheihe.cn max-c.com
+2,游戏,2068,4399游戏,4399.com
+2,游戏,2069,7k7k游戏,7k7k.com
+2,游戏,2070,17173游戏,17173.com
+2,游戏,2071,37网游,37.com
+2,游戏,2072,游民星空,gamersky.com
+2,游戏,2073,游侠网,ali213.net
+2,游戏,2082,战舰世界,wows.360.cn worldofwarships.com
+2,游戏,2083,坦克世界,wot.360.cn worldoftanks.com
+2,游戏,2099,恋与深空,papegames.com papegames.cn loveanddeepspace.com
+2,游戏,2100,元梦之星,ymzx.qq.com
+2,游戏,2109,地下城与勇士,dnf.qq.com
+2,游戏,2528,率土之滨,stzb.163.com
+2,游戏,2529,天涯明月刀,wuxia.qq.com
+2,游戏,2530,阴阳师,yys.163.com onmyoji.com
+2,游戏,2531,蛋仔派对,egg.163.com eggy.party
+2,游戏,2532,崩坏3,bh3.com honkaiimpact3.com
+2,游戏,2533,绝区零,zenlesszonezero.com
+2,游戏,2534,鸣潮,wutheringwaves.com
+2,游戏,2535,无限暖暖,infinitynikki.com
+2,游戏,2536,明日方舟,arknights.com hypergryph.com
+2,游戏,2537,剑网3,jx3.xoyo.com xoyo.com seasun.com
+2,游戏,2538,永劫无间,naraka.163.com narakabladepoint.com
+2,游戏,2539,逆水寒,nsh.163.com
+2,游戏,2540,米哈游,mihoyo.com hoyoverse.com
+2,游戏,2541,崩坏星穹铁道,hsr.hoyoverse.com
+2,游戏,2542,莉莉丝游戏,lilith.com lilithgames.com
+2,游戏,2543,库洛游戏,kurogame.com kurogames.com
+2,游戏,2544,完美世界,wanmei.com pwrd.com
+2,游戏,2545,盛趣游戏,sdo.com shengqugames.com
+2,游戏,2546,巨人网络,ztgame.com
+2,游戏,2547,WeGame,wegame.com wegame.com.cn
+2,游戏,2548,TapTap,taptap.com taptap.cn tapimg.com
+2,游戏,2549,九游,9game.cn
+2,游戏,2550,3DM,3dmgame.com
+2,游戏,2500,Steam,steampowered.com steamstatic.com steamcommunity.com steamcontent.com steam-chat.com steamchina.com
+2,游戏,2501,Epic Games,epicgames.com unrealengine.com fortnite.com easyanticheat.net epicgames.dev
+2,游戏,2502,PlayStation,playstation.com playstation.net sonyentertainmentnetwork.com
+2,游戏,2503,Xbox,xbox.com xboxlive.com xboxservices.com
+2,游戏,2504,Nintendo,nintendo.com nintendo.net nintendoswitch.com
+2,游戏,2505,Roblox,roblox.com robloxcdn.com rbxcdn.com
+2,游戏,2506,Riot Games,riotgames.com riotcdn.net valorant.com playvalorant.com
+2,游戏,2507,暴雪战网,battle.net blizzard.com blizzard.net
+2,游戏,2508,EA,www.ea.com accounts.ea.com api.ea.com origin.com eaassets-a.akamaihd.net battlefield.com thesims.com
+2,游戏,2509,Ubisoft,ubisoft.com ubisoftconnect.com ubi.com
+2,游戏,2510,GOG,gog.com gog-statics.com
+2,游戏,2511,itch.io,itch.io itch.zone
+2,游戏,2512,PUBG,pubg.com pubgmobile.com pubgcorp.com krafton.com
+2,游戏,2513,使命召唤,callofduty.com activision.com
+2,游戏,2514,Rockstar,rockstargames.com
+2,游戏,2515,Supercell,supercell.com clashofclans.com brawlstars.com clashroyale.com hayday.com
+2,游戏,2516,Pokemon GO,pokemongo.com niantic.com nianticlabs.com
+2,游戏,2517,Mobile Legends,mobilelegends.com moonton.com
+2,游戏,2518,Free Fire,freefire.com garena.com
+2,游戏,2519,Among Us,innersloth.com amongus.com
+2,游戏,2520,Candy Crush,king.com candycrush.com candycrushsaga.com
+2,游戏,2521,Arena of Valor,arenaofvalor.com
+2,游戏,2522,Dota 2,dota2.com dota2.com.cn
+2,游戏,2523,CS2,counter-strike.net valvesoftware.com
+2,游戏,2524,Apex Legends,apexlegends.com
+3,视频,3001,抖音,douyin.com douyincdn.com douyinpic.com douyinvod.com douyinstatic.com amemv.com snssdk.com iesdouyin.com
+3,视频,3004,爱奇艺,iqiyi.com qiyi.com iqiyiimg.com 71edge.com
+3,视频,3006,斗鱼,douyu.com douyucdn.cn
+3,视频,3008,虎牙直播,huya.com
+3,视频,3010,小红书,xiaohongshu.com xhscdn.com xhslink.com
+3,视频,3014,哔哩哔哩,bilibili.com bilivideo.com hdslb.com b23.tv biliapi.net biligame.com bilibili.tv
+3,视频,3016,芒果TV,mgtv.com hitv.com
+3,视频,3017,西瓜视频,ixigua.com xiguavideo.com
+3,视频,3020,咪咕视频,miguvideo.com migu.cn
+3,视频,3022,人人视频,rr.tv rrmj.tv
+3,视频,3023,央视频,cntv.cn cctv.com yangshipin.cn
+3,视频,3024,优酷,youku.com ykimg.com
+3,视频,3026,风行视频,funshion.com
+3,视频,3029,酷狗短酷,bssdl.kugou.com
+3,视频,3030,酷狗直播,fanxing.kugou.com rt-m.kugou.com
+3,视频,3084,六间房,v.6.cn
+3,视频,3089,华数TV,wasu.cn
+3,视频,3094,南瓜电影,vcinema.cn
+3,视频,3110,乐视视频,www.le.com letv.com
+3,视频,3113,酷6网,ku6.com
+3,视频,3114,新浪视频,video.sina.com.cn
+3,视频,3121,梨视频,pearvideo.com
+3,视频,3516,腾讯视频,v.qq.com video.qq.com
+3,视频,3517,快手,kuaishou.com kwaicdn.com gifshow.com kwai.com yximgs.com
+3,视频,3518,搜狐视频,tv.sohu.com tv.itc.cn
+3,视频,3519,PPTV,pptv.com
+3,视频,3520,暴风影音,baofeng.com
+3,视频,3521,AcFun,acfun.cn acfun.com
+3,视频,3522,土豆,tudou.com
+3,视频,3523,微视,weishi.qq.com weishi.com
+3,视频,3524,好看视频,haokan.baidu.com haokan.com
+3,视频,3525,全民小视频,quanmin.baidu.com
+3,视频,3526,秒拍,miaopai.com
+3,视频,3527,花椒直播,huajiao.com
+3,视频,3528,映客直播,inke.cn
+3,视频,3529,YY直播,yy.com yystatic.com
+3,视频,3530,企鹅电竞,egame.qq.com
+3,视频,3531,网易CC,cc.163.com
+3,视频,3532,Bigo Live,bigo.tv bigo.sg
+3,视频,3533,17LIVE,17.live 17app.co
+3,视频,3534,LiveMe,liveme.com
+3,视频,3535,Nimo TV,nimo.tv
+3,视频,3536,Trovo,trovo.live
+3,视频,3537,DLive,dlive.tv
+3,视频,3538,Vevo,vevo.com
+3,视频,3539,Plex,plex.tv
+3,视频,3540,韩剧TV,hanju.koudaibaobao.com koudaibaobao.com
+3,视频,3541,1905电影,1905.com
+3,视频,3542,抖音火山版,huoshan.com
+3,视频,3543,皮皮虾,pipix.com
+3,视频,3544,Tubi,tubitv.com
+3,视频,3545,iQIYI国际,iq.com
+3,视频,3546,WeTV,wetv.vip
+3,视频,3547,Viu,viu.com
+3,视频,3500,YouTube,youtube.com youtu.be ytimg.com googlevideo.com youtube-nocookie.com
+3,视频,3501,Netflix,netflix.com nflxvideo.net nflximg.net nflxext.com nflxso.net netflix.net
+3,视频,3502,TikTok,tiktok.com tiktokcdn.com tiktokv.com muscdn.com musical.ly byteoversea.com ibytedtos.com
+3,视频,3503,Prime Video,primevideo.com amazonvideo.com aiv-cdn.net
+3,视频,3504,Disney+,disneyplus.com disneystreaming.com dssott.com bamgrid.com
+3,视频,3505,Hulu,hulu.com huluim.com hulustream.com
+3,视频,3506,HBO Max,hbomax.com hbomaxcdn.com
+3,视频,3507,Paramount+,paramountplus.com cbsivideo.com
+3,视频,3508,Peacock,peacocktv.com
+3,视频,3509,Apple TV+,tv.apple.com
+3,视频,3510,Twitch,twitch.tv ttvnw.net jtvnw.net twitchcdn.net ext-twitch.tv
+3,视频,3511,Dailymotion,dailymotion.com dmcdn.net dm-event.net
+3,视频,3512,Crunchyroll,crunchyroll.com crunchyrollsvc.com vrv.co
+3,视频,3513,Rumble,rumble.com
+3,视频,3514,Odysee,odysee.com lbry.tv
+3,视频,3515,Kick,kick.com
+3,视频,3098,Vimeo,vimeo.com vimeocdn.com
+4,购物,4001,淘宝/天猫,taobao.com tmall.com alicdn.com tbcdn.cn
+4,购物,4002,京东,jd.com 360buyimg.com jdcdn.com
+4,购物,4003,唯品会,vip.com vipshop.com vipstatic.com
+4,购物,4004,拼多多,pinduoduo.com yangkeduo.com pddpic.com
+4,购物,4005,蘑菇街,mogujie.com mogucdn.com
+4,购物,4006,苏宁易购,suning.com suning.cn
+4,购物,4007,当当网,dangdang.com
+4,购物,4008,1号店,yhd.com
+4,购物,4009,朴朴超市,pupumall.com pupuapi.com
+4,购物,4012,闲鱼,goofish.com 2.taobao.com
+4,购物,4013,叮咚买菜,ddxq.mobi 100.me
+4,购物,4014,小米有品,youpin.mi.com
+4,购物,4015,微店,weidian.com
+4,购物,4017,H&M,hm.com
+4,购物,4019,什么值得买,smzdm.com
+4,购物,4021,转转,zhuanzhuan.com zhuanstatic.com
+4,购物,4022,网易严选,you.163.com yanxuan.com
+4,购物,4024,考拉海购,kaola.com
+4,购物,4025,宜家,ikea.com ikea.cn
+4,购物,4029,洋码头,ymatou.com
+4,购物,4035,有货,yoho.cn yohobuy.com
+4,购物,4036,得物,dewu.com poizon.com
+4,购物,4040,国美,gome.com.cn gome.com
+4,购物,4041,酒仙网,jiuxian.com
+4,购物,4052,1688,1688.com
+4,购物,4053,亚马逊,amazon.com amazon.cn amazon.co.jp amazon.de amazon.co.uk amazon.fr amazon.it amazon.es amazon.ca amazon.com.au amazon.in amazon.com.br amazon.com.mx media-amazon.com amazonpay.com
+4,购物,4054,Lazada,lazada.com lazada.sg lazada.co.id lazada.com.my lazada.ph lazada.co.th lazada.vn slatic.net
+4,购物,4055,抖音商城,ecombdimg.com jinritemai.com
+4,购物,4524,聚美优品,jumei.com
+4,购物,4525,盒马,freshippo.com
+4,购物,4526,快手小店,kwaishop.com
+4,购物,4527,Yami,yamibuy.com
+4,购物,4528,Weee,sayweee.com
+4,购物,4529,京东到家,jddj.com
+4,购物,4530,爱回收,aihuishou.com
+4,购物,4531,瓜子二手车,guazi.com
+4,购物,4532,识货,shihuo.cn
+4,购物,4533,Macy's,macys.com
+4,购物,4534,Lowe's,lowes.com
+4,购物,4535,Zalando,zalando.com
+4,购物,4500,eBay,ebay.com ebay.co.uk ebay.de ebay.fr ebay.it ebay.es ebay.ca ebay.com.au ebayimg.com ebaystatic.com
+4,购物,4501,Walmart,walmart.com walmartimages.com
+4,购物,4502,Target,target.com
+4,购物,4503,Best Buy,bestbuy.com
+4,购物,4504,Costco,costco.com
+4,购物,4505,Etsy,etsy.com etsystatic.com
+4,购物,4506,Temu,temu.com
+4,购物,4507,SHEIN,shein.com sheincdn.com
+4,购物,4508,Wish,wish.com
+4,购物,4509,Shopee,shopee.com shopee.sg shopee.co.id shopee.com.my shopee.ph shopee.co.th shopee.vn shopee.com.br shopee.tw
+4,购物,4510,AliExpress,aliexpress.com
+4,购物,4511,阿里巴巴国际站,alibaba.com
+4,购物,4512,Rakuten,rakuten.com rakuten.co.jp rakuten.de rakuten.fr
+4,购物,4513,Mercado Libre,mercadolibre.com mercadolivre.com.br mercadolibre.com.ar mercadolibre.com.mx mercadolibre.com.co mercadolibre.cl mercadolibre.com.pe mlstatic.com
+4,购物,4514,Flipkart,flipkart.com flixcart.com
+4,购物,4515,Newegg,newegg.com
+4,购物,4516,Home Depot,homedepot.com
+4,购物,4517,Nike,nike.com
+4,购物,4518,Adidas,adidas.com
+4,购物,4519,优衣库,uniqlo.com
+4,购物,4520,Zara,zara.com
+4,购物,4521,Sephora,sephora.com sephora.cn
+4,购物,4522,Wayfair,wayfair.com
+4,购物,4523,ASOS,asos.com
+5,音乐,5001,网易云音乐,music.163.com music.126.net
+5,音乐,5002,QQ音乐,qqmusic.qq.com y.qq.com music.qq.com
+5,音乐,5003,酷狗音乐,kugou.com kgimg.com
+5,音乐,5004,酷我音乐,kuwo.cn
+5,音乐,5005,喜马拉雅,ximalaya.com
+5,音乐,5008,音悦台,yinyuetai.com
+5,音乐,5009,豆瓣FM,douban.fm
+5,音乐,5010,唱吧,changba.com
+5,音乐,5012,懒人听书,lrts.me
+5,音乐,5514,蜻蜓FM,qingting.fm qtfm.cn
+5,音乐,5515,荔枝FM,lizhi.fm lizhifm.com
+5,音乐,5516,咪咕音乐,music.migu.cn
+5,音乐,5517,全民K歌,kg.qq.com
+5,音乐,5518,5sing,5sing.com
+5,音乐,5519,汽水音乐,qishui.com
+5,音乐,5520,Audiomack,audiomack.com
+5,音乐,5521,Mixcloud,mixcloud.com
+5,音乐,5522,Qobuz,qobuz.com
+5,音乐,5500,Spotify,spotify.com spotifycdn.com
+5,音乐,5501,Apple Music,music.apple.com
+5,音乐,5502,YouTube Music,music.youtube.com
+5,音乐,5503,SoundCloud,soundcloud.com sndcdn.com
+5,音乐,5504,Deezer,deezer.com dzcdn.net
+5,音乐,5505,Tidal,tidal.com
+5,音乐,5506,Amazon Music,music.amazon.com
+5,音乐,5507,Pandora,pandora.com
+5,音乐,5508,Audible,audible.com
+5,音乐,5509,iHeartRadio,iheart.com iheartradio.com
+5,音乐,5510,Shazam,shazam.com
+5,音乐,5511,Last.fm,last.fm
+5,音乐,5512,Bandcamp,bandcamp.com bcbits.com
+5,音乐,5513,Napster,napster.com
+6,招聘,6001,前程无忧,51job.com 51jobcdn.com
+6,招聘,6002,智联招聘,zhaopin.com
+6,招聘,6003,猎聘,liepin.com
+6,招聘,6006,领英,linkedin.com licdn.com lnkd.in
+6,招聘,6007,斗米,doumi.com
+6,招聘,6008,看准网,kanzhun.com
+6,招聘,6009,应届生求职,yingjiesheng.com
+6,招聘,6010,中华英才网,chinahr.com
+6,招聘,6011,拉勾网,lagou.com
+6,招聘,6012,大街网,dajie.com
+6,招聘,6013,BOSS直聘,zhipin.com bosszhipin.com
+6,招聘,6500,脉脉,maimai.cn
+6,招聘,6501,Indeed,indeed.com indeed.co.uk indeed.ca indeed.de indeed.fr indeed.co.in indeed.com.au
+6,招聘,6502,Glassdoor,glassdoor.com
+6,招聘,6503,Monster,monster.com
+6,招聘,6504,Upwork,upwork.com
+6,招聘,6505,Fiverr,fiverr.com fiverrcdn.com
+6,招聘,6506,实习僧,shixiseng.com
+6,招聘,6507,牛客网,nowcoder.com
+6,招聘,6508,LeetCode,leetcode.com leetcode.cn
+6,招聘,6509,ZipRecruiter,ziprecruiter.com
+6,招聘,6510,Wellfound,wellfound.com
+7,下载,7001,迅雷,xunlei.com xunlei.cn
+7,下载,7002,App Store,apps.apple.com itunes.apple.com
+7,下载,7005,vivo应用商店,appstore.vivo.com.cn apkappdefwsdl.vivo.com.cn
+7,下载,7013,百度手机助手,shouji.baidu.com
+7,下载,7020,Windows更新,update.microsoft.com windowsupdate.com
+7,下载,7021,华为应用市场,appgallery.huawei.com dbankcdn.com dbankcloud.cn
+7,下载,7037,华军软件园,onlinedown.net
+7,下载,7044,魅族应用商店,app.meizu.com api-app.meizu.com
+7,下载,7045,OPPO应用商店,heytapdownload.com
+7,下载,7046,应用宝,cms.myapp.com yyb.qq.com
+7,下载,7047,小米应用商店,market.xiaomi.com
+7,下载,7048,酷安,coolapk.com adukwai.com
+7,下载,7500,Google Play,play.google.com
+7,下载,7501,Microsoft Store,apps.microsoft.com
+7,下载,7502,三星应用商店,samsungapps.com
+7,下载,7503,豌豆荚,wandoujia.com
+7,下载,7504,360手机助手,zhushou.360.cn
+7,下载,7522,腾讯软件中心,pc.qq.com soft.qq.com
+7,下载,7523,太平洋下载,dl.pconline.com.cn
+7,下载,7524,ZOL软件下载,download.zol.com.cn
+7,下载,7525,2345软件大全,soft.2345.com
+7,下载,7526,天空下载,skycn.com
+7,下载,7527,FileHippo,filehippo.com
+7,下载,7528,Softpedia,softpedia.com
+7,下载,7521,SourceForge,sourceforge.net
+7,下载,7007,天翼云盘,cloud.189.cn ctyunapi.cn
+7,下载,7008,腾讯微云,weiyun.com
+7,下载,7009,坚果云,jianguoyun.com
+7,下载,7010,蓝奏云,lanzou.com lanzoui.com lanzoux.com
+7,下载,7011,华为云,cloud.huawei.com hicloud.com myhuaweicloud.cn
+7,下载,7032,阿里云盘,aliyundrive.com alipan.com
+7,下载,7505,百度网盘,pan.baidu.com baidupcs.com pcs.baidu.com
+7,下载,7506,夸克网盘,pan.quark.cn
+7,下载,7507,115网盘,115.com 115cdn.com
+7,下载,7508,城通网盘,ctfile.com
+7,下载,7509,123云盘,123pan.com 123684.com
+7,下载,7510,迅雷云盘,pan.xunlei.com
+7,下载,7511,移动云盘,yun.139.com
+7,下载,7512,联通云盘,pan.wo.cn
+7,下载,7513,Dropbox,dropbox.com dropboxstatic.com dropboxusercontent.com
+7,下载,7514,Google Drive,drive.google.com
+7,下载,7515,OneDrive,onedrive.com 1drv.ms
+7,下载,7516,iCloud,icloud.com icloud-content.com
+7,下载,7517,MEGA,mega.nz mega.co.nz
+7,下载,7518,MediaFire,mediafire.com
+7,下载,7519,pCloud,pcloud.com
+7,下载,7520,Box,box.com
+7,下载,7030,向日葵,oray.com oray.net
+7,下载,7031,TeamViewer,teamviewer.com
+7,下载,7038,360安全卫士,f.360.cn wsm.360.cn
+7,下载,7039,360软件管家,soft.360.cn
+7,下载,7040,鲁大师,ludashi.com
+7,下载,7043,腾讯电脑管家,gj.qq.com
+7,下载,7054,AnyDesk,anydesk.com
+7,下载,7055,WPS,wps.cn wpscdn.cn kdocs.cn ksord.com ksosoft.com
+8,常用网站,8001,百度,baidu.com bdstatic.com
+8,常用网站,8002,新浪,sina.com.cn sina.cn
+8,常用网站,8003,搜狐,sohu.com sohucs.com
+8,常用网站,8004,网易,163.com 126.com 126.net netease.com
+8,常用网站,8005,凤凰网,ifeng.com
+8,常用网站,8006,人民网,people.com.cn
+8,常用网站,8007,中国网,china.com.cn china.org.cn
+8,常用网站,8009,hao123,hao123.com
+8,常用网站,8010,2345,2345.com
+8,常用网站,8020,天涯社区,tianya.cn
+8,常用网站,8051,百姓网,baixing.com
+8,常用网站,8057,CSDN,csdn.net
+8,常用网站,8066,虎扑,hupu.com
+8,常用网站,8142,爱企查,aiqicha.baidu.com
+8,常用网站,8145,百度贴吧,tieba.baidu.com tiebacdn.com
+8,常用网站,8146,百度知道,zhidao.baidu.com
+8,常用网站,8029,太平洋汽车,pcauto.com.cn
+8,常用网站,8030,易车,bitauto.com
+8,常用网站,8031,爱卡汽车,xcar.com.cn
+8,常用网站,8037,全景网,p5w.net
+8,常用网站,8038,中彩网,zhcw.com
+8,常用网站,8039,体育彩票,lottery.gov.cn
+8,常用网站,8056,千图网,58pic.com
+8,常用网站,8065,CCTV5,sports.cctv.com
+8,常用网站,8092,中国福彩,cwl.gov.cn
+8,常用网站,8093,新浪彩票,lottery.sina.com.cn
+8,常用网站,8094,竞彩网,sporttery.cn
+8,常用网站,8096,新浪体育,sports.sina.com.cn
+8,常用网站,8061,纵横中文网,zongheng.com
+8,常用网站,8062,起点中文网,qidian.com
+8,常用网站,8063,飞卢小说,faloo.com
+8,常用网站,8064,潇湘书院,xxsy.net
+8,常用网站,8500,Google,google.com google.co.uk google.co.jp google.de google.fr google.ca google.com.au google.com.hk google.com.tw google.com.sg google.co.in gstatic.com googleapis.com googleusercontent.com withgoogle.com
+8,常用网站,8501,Yahoo,yahoo.com yimg.com
+8,常用网站,8502,DuckDuckGo,duckduckgo.com
+8,常用网站,8503,Yandex,yandex.com yandex.ru yastatic.net
+8,常用网站,8504,Naver,naver.com nstatic.net
+8,常用网站,8505,Wikipedia,wikipedia.org wikimedia.org wikipedia.com
+8,常用网站,8506,微软,microsoft.com microsoftonline.com www.live.com login.live.com office.com office.net msn.com windows.com sharepoint.com
+8,常用网站,8087,GitHub,github.com githubusercontent.com githubassets.com
+8,常用网站,8089,Gitee,gitee.com
+8,常用网站,8090,Bing,bing.com bing.net
+8,常用网站,8507,GitLab,gitlab.com gitlab.io
+8,常用网站,8508,Stack Overflow,stackoverflow.com stackexchange.com sstatic.net
+8,常用网站,8509,Medium,medium.com
+8,常用网站,8510,Substack,substack.com substackcdn.com
+8,常用网站,8511,WordPress,wordpress.com wp.com wordpress.org gravatar.com
+8,常用网站,8512,Blogger,blogspot.com blogger.com
+8,常用网站,8513,Wix,wix.com wixstatic.com
+8,常用网站,8514,Squarespace,squarespace.com sqspcdn.com
+8,常用网站,8515,Cloudflare,cloudflare.com cloudflare.net
+8,常用网站,8516,AWS,aws.amazon.com amazonaws.com cloudfront.net
+8,常用网站,8517,Azure,azure.com azurewebsites.net azureedge.net
+8,常用网站,8518,阿里云,aliyun.com aliyuncs.com
+8,常用网站,8519,腾讯云,cloud.tencent.com qcloud.com myqcloud.com
+8,常用网站,8520,百度智能云,cloud.baidu.com bcebos.com
+8,常用网站,8521,DigitalOcean,digitalocean.com digitaloceanspaces.com
+8,常用网站,8522,Vultr,vultr.com
+8,常用网站,8523,Linode,linode.com
+8,常用网站,8524,Namecheap,namecheap.com
+8,常用网站,8525,GoDaddy,godaddy.com
+8,常用网站,8529,搜狗,sogou.com sogoucdn.com
+8,常用网站,8530,360搜索,so.com 360.cn qhimg.com
+8,常用网站,8531,神马搜索,sm.cn
+8,常用网站,8532,夸克,quark.cn
+8,常用网站,8533,UC浏览器,uc.cn ucweb.com
+8,常用网站,8534,QQ浏览器,browser.qq.com
+8,常用网站,8535,Firefox,mozilla.org mozilla.net
+8,常用网站,8551,Opera,opera.com
+8,常用网站,8552,Brave,brave.com
+8,常用网站,8553,Tor,torproject.org
+8,常用网站,8098,小米官网,mi.com xiaomi.com
+8,常用网站,8105,中国移动,10086.cn
+8,常用网站,8106,中国联通,10010.com
+8,常用网站,8107,中国电信,189.cn
+8,常用网站,8108,华为商城,vmall.com
+8,常用网站,8110,vivo官网,vivo.com.cn
+8,常用网站,8111,华为官网,huawei.com
+8,常用网站,8112,苹果官网,apple.com mzstatic.com cdn-apple.com aaplimg.com
+8,常用网站,8536,联想,lenovo.com lenovo.com.cn
+8,常用网站,8537,戴尔,dell.com
+8,常用网站,8538,惠普,www.hp.com hp.com.cn
+8,常用网站,8539,华硕,asus.com
+8,常用网站,8540,英伟达,nvidia.com nvidia.cn
+8,常用网站,8541,AMD,amd.com
+8,常用网站,8542,英特尔,intel.com intel.cn
+8,常用网站,8543,荣耀,honor.com hihonor.com
+8,常用网站,8544,OPPO,oppo.com
+8,常用网站,8545,三星,samsung.com
+8,常用网站,8546,小米商城,store.mi.com
+8,常用网站,8099,BBC,bbc.com bbc.co.uk bbci.co.uk
+8,常用网站,8526,ESPN,espn.com espncdn.com
+8,常用网站,8527,IMDb,imdb.com media-imdb.com
+8,常用网站,8528,Rotten Tomatoes,rottentomatoes.com
+8,常用网站,8100,腾讯智影,zenvideo.qq.com
+8,常用网站,8133,新华网,xinhuanet.com news.cn
+8,常用网站,8135,国际在线,cri.cn
+8,常用网站,8136,中经网,ce.cn
+8,常用网站,8137,求是网,qstheory.cn
+8,常用网站,8138,中青网,youth.cn
+8,常用网站,8547,12377,12377.cn
+8,常用网站,8548,中国政府网,www.gov.cn
+8,常用网站,8549,国家税务总局,chinatax.gov.cn
+8,常用网站,8550,国家医保局,nhsa.gov.cn
+8,常用网站,8104,太平洋电脑,pconline.com.cn
+8,常用网站,8554,腾讯官网,tencent.com tencent.net
+8,常用网站,8555,穷游网,qyer.com
+8,常用网站,8556,驴妈妈,lvmama.com
+8,常用网站,8557,懂车帝,dongchedi.com
+8,常用网站,8558,中关村在线,zol.com.cn
+8,常用网站,8559,博客园,cnblogs.com
+8,常用网站,8560,开源中国,oschina.net
+8,常用网站,8561,V2EX,v2ex.com
+8,常用网站,8562,掘金,juejin.cn
+8,常用网站,8579,Daum,daum.net daumcdn.net
+8,常用网站,8563,Imgur,imgur.com
+8,常用网站,8564,Flickr,flickr.com
+8,常用网站,8565,DeviantArt,deviantart.com
+8,常用网站,8566,Behance,behance.net
+8,常用网站,8567,Dribbble,dribbble.com
+8,常用网站,8568,Pixiv,pixiv.net
+8,常用网站,8569,Unsplash,unsplash.com
+8,常用网站,8570,Shopify,shopify.com myshopify.com
+8,常用网站,8571,Salesforce,salesforce.com force.com
+8,常用网站,8572,Oracle,oracle.com
+8,常用网站,8573,IBM,ibm.com
+8,常用网站,8574,SAP,sap.com
+8,常用网站,8575,Sony,sony.com
+8,常用网站,8576,OnePlus,oneplus.com
+8,常用网站,8577,realme,realme.com
+8,常用网站,8578,Bitbucket,bitbucket.org
+9,教育,9001,学而思,xueersi.com 100tal.com xesimg.com
+9,教育,9010,新东方,xdf.cn koolearn.com
+9,教育,9030,猿辅导,yuanfudao.com yfd.com
+9,教育,9040,作业帮,zuoyebang.com zybang.com
+9,教育,9500,有道精品课,ke.youdao.com
+9,教育,9501,中国大学MOOC,icourse163.org
+9,教育,9502,慕课网,imooc.com
+9,教育,9503,腾讯课堂,ke.qq.com
+9,教育,9504,网易云课堂,study.163.com
+9,教育,9505,学堂在线,xuetangx.com
+9,教育,9511,扇贝,shanbay.com
+9,教育,9512,百词斩,baicizhan.com
+9,教育,9513,流利说,liulishuo.com
+9,教育,9514,51Talk,51talk.com
+9,教育,9515,VIPKID,vipkid.com
+9,教育,9516,沪江,hujiang.com
+9,教育,9517,粉笔,fenbi.com
+9,教育,9518,中公教育,offcn.com
+9,教育,9519,华图教育,huatu.com
+9,教育,9520,考研帮,kaoyan.com
+9,教育,9521,超星学习通,chaoxing.com xuexitong.com
+9,教育,9522,中国知网,cnki.net
+9,教育,9523,万方数据,wanfangdata.com.cn
+9,教育,9524,维普,cqvip.com
+9,教育,9525,百度文库,wenku.baidu.com
+9,教育,9526,道客巴巴,doc88.com
+9,教育,9527,豆丁网,docin.com
+9,教育,9528,原创力文档,book118.com
+9,教育,9529,学科网,zxxk.com
+9,教育,9530,菁优网,jyeoo.com
+9,教育,9531,网易公开课,open.163.com
+9,教育,9532,TED,ted.com
+9,教育,9533,学习强国,xuexi.cn
+9,教育,9534,得到,dedao.cn igetget.com
+9,教育,9535,Skillshare,skillshare.com
+9,教育,9536,MasterClass,masterclass.com
+9,教育,9537,Codecademy,codecademy.com
+9,教育,9538,freeCodeCamp,freecodecamp.org
+9,教育,9506,Coursera,coursera.org
+9,教育,9507,edX,edx.org
+9,教育,9508,Udemy,udemy.com udemycdn.com
+9,教育,9509,Khan Academy,khanacademy.org kastatic.org kasandbox.org
+9,教育,9510,Duolingo,duolingo.com duolingo.cn
+10,生活,10034,饿了么,ele.me elemecdn.com
+10,生活,10035,美团,meituan.com meituan.net
+10,生活,10500,大众点评,dianping.com dpfile.com
+10,生活,10528,快递100,kuaidi100.com
+10,生活,10529,丰巢,fcbox.com
+10,生活,10530,闪送,ishansong.com
+10,生活,10531,企查查,qcc.com
+10,生活,10532,下厨房,xiachufang.com
+10,生活,10523,豆果美食,douguo.com
+10,生活,10524,美食杰,meishi.cc
+10,生活,10017,飞猪,fliggy.com alitrip.com
+10,生活,10018,12306,12306.cn
+10,生活,10019,马蜂窝,mafengwo.cn
+10,生活,10020,途牛,tuniu.com
+10,生活,10023,同程旅行,www.ly.com m.ly.com 17u.cn
+10,生活,10101,高德地图,amap.com autonavi.com amapauto.com
+10,生活,10501,携程,ctrip.com trip.com
+10,生活,10502,去哪儿,qunar.com qunarzz.com
+10,生活,10503,Airbnb,airbnb.com airbnb.cn muscache.com
+10,生活,10504,Booking,booking.com
+10,生活,10505,Expedia,expedia.com
+10,生活,10506,TripAdvisor,tripadvisor.com tacdn.com
+10,生活,10507,Agoda,agoda.com
+10,生活,10508,Uber,uber.com
+10,生活,10509,Lyft,lyft.com
+10,生活,10510,滴滴出行,didiglobal.com xiaojukeji.com didichuxing.com
+10,生活,10511,百度地图,map.baidu.com bmap.com
+10,生活,10512,腾讯地图,map.qq.com qqmap.com
+10,生活,10513,顺丰速运,sf-express.com
+10,生活,10514,菜鸟,cainiao.com
+10,生活,10515,中国邮政,chinapost.com.cn ems.com.cn
+10,生活,10006,链家,lianjia.com
+10,生活,10007,天眼查,tianyancha.com
+10,生活,10012,安居客,anjuke.com
+10,生活,10013,房天下,fang.com
+10,生活,10014,58同城,58.com 58cdn.com
+10,生活,10024,世纪佳缘,jiayuan.com
+10,生活,10516,赶集网,ganji.com
+10,生活,10517,自如,ziroom.com
+10,生活,10518,贝壳找房,www.ke.com m.ke.com bkimg.com
+10,生活,10519,土巴兔,to8to.com
+10,生活,10520,齐家网,jia.com
+10,生活,10521,百合网,baihe.com
+10,生活,10522,珍爱网,zhenai.com
+10,生活,10004,豆瓣,douban.com doubanio.com
+10,生活,10005,知乎,zhihu.com zhimg.com
+10,生活,10011,掌阅,ireader.com zhangyue.com
+10,生活,10015,动漫之家,dmzj.com
+10,生活,10016,汽车之家,autohome.com.cn autohome.com
+10,生活,10525,墨迹天气,moji.com mojichina.com
+10,生活,10526,彩云天气,caiyunapp.com
+10,生活,10527,中国天气,weather.com.cn
+10,生活,10533,番茄小说,fanqienovel.com
+10,生活,10534,七猫小说,qimao.com
+10,生活,10535,微信读书,weread.qq.com
+10,生活,10536,QQ阅读,book.qq.com
+10,生活,10537,谷歌地图,maps.google.com
+10,生活,10538,Waze,waze.com
+10,生活,10539,哈啰出行,hellobike.com
+10,生活,10540,货拉拉,huolala.cn
+10,生活,10549,晋江文学城,jjwxc.net
+10,生活,10550,途家,tujia.com
+10,生活,10551,T3出行,t3go.cn
+10,生活,10552,嘀嗒出行,didachuxing.com
+10,生活,10553,途虎养车,tuhu.cn
+10,生活,10554,Kayak,kayak.com
+10,生活,10555,Skyscanner,skyscanner.net
+10,生活,10556,Marriott,marriott.com
+10,生活,10557,Hilton,hilton.com
+10,生活,10558,Zomato,zomato.com
+10,生活,10559,Swiggy,swiggy.com
+10,生活,10560,Foodpanda,foodpanda.com
+10,生活,10561,iFood,ifood.com.br
+10,生活,10541,DoorDash,doordash.com
+10,生活,10542,Uber Eats,ubereats.com
+10,生活,10543,Grubhub,grubhub.com
+10,生活,10544,Deliveroo,deliveroo.com
+10,生活,10545,Just Eat,just-eat.com just-eat.co.uk
+10,生活,10546,Instacart,instacart.com
+10,生活,10547,Grab,grab.com
+10,生活,10548,Bolt,bolt.eu
+11,工具,11500,腾讯文档,docs.qq.com
+11,工具,11501,石墨文档,shimo.im
+11,工具,11502,语雀,yuque.com
+11,工具,11503,Notion,notion.so notion.site
+11,工具,11504,Evernote,evernote.com
+11,工具,11505,印象笔记,yinxiang.com
+11,工具,11506,OneNote,onenote.com
+11,工具,11507,Trello,trello.com
+11,工具,11508,Asana,asana.com
+11,工具,11509,Jira,atlassian.com atlassian.net jira.com
+11,工具,11510,Monday,monday.com
+11,工具,11511,Airtable,airtable.com
+11,工具,11512,Figma,figma.com figstatic.com
+11,工具,11513,Canva,canva.com canva.cn
+11,工具,11514,Adobe,adobe.com adobelogin.com typekit.net
+11,工具,11515,Autodesk,autodesk.com
+11,工具,11516,剪映,capcut.com capcut.cn jianying.com
+11,工具,11517,美图秀秀,meitu.com meipai.com
+11,工具,11518,稿定设计,gaoding.com
+11,工具,11519,创客贴,chuangkit.com
+11,工具,11520,ToDesk,todesk.com
+11,工具,11521,RustDesk,rustdesk.com
+11,工具,11522,搜狗输入法,pinyin.sogou.com shurufa.sogou.com
+11,工具,11523,讯飞输入法,iflytek.com xfyun.cn
+11,工具,11524,百度输入法,shurufa.baidu.com imes.baidu.com
+11,工具,11525,有道词典,dict.youdao.com youdao.com
+11,工具,11526,金山词霸,iciba.com
+11,工具,11527,欧路词典,eudic.net
+11,工具,11528,百度翻译,fanyi.baidu.com
+11,工具,11529,DeepL,deepl.com
+11,工具,11530,Google 翻译,translate.google.com
+11,工具,11531,Grammarly,grammarly.com
+11,工具,11532,1Password,1password.com
+11,工具,11533,Bitwarden,bitwarden.com
+11,工具,11534,LastPass,lastpass.com
+11,工具,11542,火绒安全,huorong.cn
+11,工具,11543,卡巴斯基,kaspersky.com
+11,工具,11544,Avast,avast.com
+11,工具,11545,Norton,norton.com
+11,工具,11546,McAfee,mcafee.com
+11,工具,11535,NordVPN,nordvpn.com
+11,工具,11536,ExpressVPN,expressvpn.com
+11,工具,11537,Surfshark,surfshark.com
+11,工具,11538,ProtonVPN,protonvpn.com proton.me
+11,工具,11539,Mullvad,mullvad.net
+11,工具,11540,Speedtest,speedtest.net ookla.com
+11,工具,11541,测速网,speedtest.cn
+11,工具,11547,腾讯会议,meeting.tencent.com meeting.qq.com
+11,工具,11548,Google Meet,meet.google.com
+11,工具,11549,Webex,webex.com
+11,工具,11550,Google Docs,docs.google.com
+11,工具,11551,Patreon,patreon.com
+11,工具,11552,Docker,docker.com
+11,工具,11553,Kubernetes,kubernetes.io
+11,工具,11554,npm,npmjs.com
+11,工具,11555,PyPI,pypi.org
+11,工具,11556,PyTorch,pytorch.org
+11,工具,11557,TensorFlow,tensorflow.org
+11,工具,11558,Terraform,terraform.io
+11,工具,11559,Akamai,akamai.com
+11,工具,11560,Fastly,fastly.com
+11,工具,11561,Apache,apache.org
+11,工具,11562,WiFi万能钥匙,51y5.net ttwifi.net
+11,工具,11563,小爱音箱,ai.xiaomi.com mina.mi.com
+11,工具,11564,萤石云,ys7.com
+11,工具,11565,Miro,miro.com
+11,工具,11566,Loom,loom.com
+11,工具,11567,Zapier,zapier.com
+11,工具,11568,Todoist,todoist.com
+11,工具,11569,Obsidian,obsidian.md
+11,工具,11570,Linear,linear.app
+11,工具,11571,Calendly,calendly.com
+11,工具,11572,Bitdefender,bitdefender.com
+11,工具,11573,Malwarebytes,malwarebytes.com
+12,新闻资讯,12500,今日头条,toutiao.com toutiaoimg.com bytedance.com
+12,新闻资讯,12501,腾讯新闻,news.qq.com new.qq.com
+12,新闻资讯,12502,网易新闻,news.163.com 3g.163.com
+12,新闻资讯,12503,新浪新闻,news.sina.com.cn
+12,新闻资讯,12504,搜狐新闻,news.sohu.com
+12,新闻资讯,12505,澎湃新闻,thepaper.cn
+12,新闻资讯,12506,界面新闻,jiemian.com
+12,新闻资讯,12507,财新网,caixin.com caixinimg.com
+12,新闻资讯,12508,第一财经,yicai.com
+12,新闻资讯,12509,观察者网,guancha.cn
+12,新闻资讯,12510,环球网,huanqiu.com
+12,新闻资讯,12511,参考消息,cankaoxiaoxi.com
+12,新闻资讯,12512,中国新闻网,chinanews.com.cn chinanews.com
+12,新闻资讯,12513,央视新闻,news.cctv.com
+12,新闻资讯,12514,中国青年报,cyol.com
+12,新闻资讯,12515,36氪,36kr.com
+12,新闻资讯,12516,虎嗅,huxiu.com
+12,新闻资讯,12517,IT之家,ithome.com
+12,新闻资讯,12518,爱范儿,ifanr.com
+12,新闻资讯,12519,快科技,mydrivers.com
+12,新闻资讯,12520,CNN,cnn.com
+12,新闻资讯,12521,纽约时报,nytimes.com
+12,新闻资讯,12522,卫报,theguardian.com guim.co.uk
+12,新闻资讯,12523,路透社,reuters.com reutersmedia.net
+12,新闻资讯,12524,美联社,apnews.com
+12,新闻资讯,12525,彭博社,bloomberg.com bloomberg.net
+12,新闻资讯,12526,华尔街日报,wsj.com
+12,新闻资讯,12527,华盛顿邮报,washingtonpost.com
+12,新闻资讯,12528,福布斯,forbes.com
+12,新闻资讯,12529,The Verge,theverge.com
+12,新闻资讯,12530,TechCrunch,techcrunch.com
+12,新闻资讯,12531,Wired,wired.com
+12,新闻资讯,12532,Ars Technica,arstechnica.com
+12,新闻资讯,12533,Engadget,engadget.com
+12,新闻资讯,12534,Hacker News,news.ycombinator.com ycombinator.com
+12,新闻资讯,12535,少数派,sspai.com
+12,新闻资讯,12536,光明网,gmw.cn
+12,新闻资讯,12537,中国日报,chinadaily.com.cn
+12,新闻资讯,12538,新京报,bjnews.com.cn
+12,新闻资讯,12539,南方周末,infzm.com
+12,新闻资讯,12540,钛媒体,tmtpost.com
+12,新闻资讯,12541,雷锋网,leiphone.com
+12,新闻资讯,12542,机器之心,jiqizhixin.com
+13,成人内容,13500,Pornhub,pornhub.com phncdn.com pornhub.net
+13,成人内容,13501,XVideos,xvideos.com xvideos.es xvideos-cdn.com
+13,成人内容,13502,XNXX,xnxx.com xnxx-cdn.com
+13,成人内容,13503,xHamster,xhamster.com xhcdn.com xhamster.desi
+13,成人内容,13504,RedTube,redtube.com rdtcdn.com
+13,成人内容,13505,YouPorn,youporn.com ypncdn.com
+13,成人内容,13506,OnlyFans,onlyfans.com
+13,成人内容,13507,Chaturbate,chaturbate.com
+13,成人内容,13508,Stripchat,stripchat.com
+13,成人内容,13509,LiveJasmin,livejasmin.com
+13,成人内容,13510,Brazzers,brazzers.com
+13,成人内容,13511,BangBros,bangbros.com
+13,成人内容,13512,nhentai,nhentai.net
+13,成人内容,13513,Hanime,hanime.tv
+13,成人内容,13514,91porn,91porn.com
+13,成人内容,13515,草榴社区,t66y.com
+14,金融,14001,建设银行,ccb.com ccb.com.cn
+14,金融,14002,农业银行,abchina.com abchina.com.cn
+14,金融,14003,中国银行,boc.cn boc.com
+14,金融,14004,交通银行,bankcomm.com
+14,金融,14005,招商银行,cmbchina.com
+14,金融,14006,邮政储蓄银行,psbc.com
+14,金融,14007,兴业银行,cib.com.cn
+14,金融,14008,浦发银行,spdb.com.cn
+14,金融,14009,中信银行,citicbank.com
+14,金融,14010,上海银行,bosc.cn
+14,金融,14011,平安银行,pingan.com.cn pingan.com
+14,金融,14012,中国人民银行,pbc.gov.cn
+14,金融,14013,北京银行,bankofbeijing.com.cn
+14,金融,14014,云闪付/银联,95516.com unionpay.com unionpay.cn
+14,金融,14015,花旗银行,citibank.com.cn citibank.com
+14,金融,14016,工商银行,icbc.com.cn icbc.com
+14,金融,14017,广发银行,cgbchina.com.cn
+14,金融,14018,汇丰银行,hsbc.com.cn hsbc.com
+14,金融,14019,光大银行,cebbank.com
+14,金融,14020,民生银行,cmbc.com.cn
+14,金融,14027,宁波银行,nbcb.com.cn
+14,金融,14527,华夏银行,hxb.com.cn
+14,金融,14500,支付宝,alipay.com alipayobjects.com
+14,金融,14501,微信支付,wxpay.qq.com pay.weixin.qq.com wechatpay.com
+14,金融,14502,PayPal,paypal.com paypalobjects.com paypal.me
+14,金融,14503,Stripe,stripe.com
+14,金融,14504,Visa,visa.com
+14,金融,14505,Mastercard,mastercard.com
+14,金融,14506,American Express,americanexpress.com amex.com
+14,金融,14507,Coinbase,coinbase.com
+14,金融,14508,Binance,binance.com
+14,金融,14509,OKX,okx.com
+14,金融,14510,HTX,htx.com huobi.com
+14,金融,14511,Kraken,kraken.com
+14,金融,14512,Crypto.com,crypto.com
+14,金融,14513,MetaMask,metamask.io
+14,金融,14021,金融界,jrj.com.cn
+14,金融,14022,中金在线,cnfol.com
+14,金融,14023,东方财富,eastmoney.com
+14,金融,14024,证券之星,stockstar.com
+14,金融,14025,雪球,xueqiu.com
+14,金融,14026,招商证券,cmschina.com
+14,金融,14514,同花顺,10jqka.com.cn
+14,金融,14515,华尔街见闻,wallstreetcn.com
+14,金融,14516,财联社,cls.cn
+14,金融,14517,富途,futunn.com futuhk.com
+14,金融,14518,老虎证券,tigerbrokers.com
+14,金融,14519,京东金融,jdpay.com
+14,金融,14520,度小满,duxiaoman.com
+14,金融,14521,陆金所,lu.com
+14,金融,14522,拍拍贷,ppdai.com
+14,金融,14523,中信证券,citics.com cs.ecitic.com
+14,金融,14524,华泰证券,htsc.com.cn
+14,金融,14525,国泰君安,gtja.com
+14,金融,14526,广发证券,gf.com.cn
+14,金融,14528,Venmo,venmo.com
+14,金融,14529,Cash App,cash.app
+14,金融,14530,Revolut,revolut.com
+14,金融,14531,Wise,wise.com
+14,金融,14532,Klarna,klarna.com
+14,金融,14533,Robinhood,robinhood.com
+14,金融,14534,Webull,webull.com
+14,金融,14535,Google Pay,pay.google.com googlepay.com
+14,金融,14536,Bybit,bybit.com
+14,金融,14537,KuCoin,kucoin.com
+14,金融,14538,Gate.io,gate.io
+14,金融,14539,Bitget,bitget.com
+14,金融,14540,OpenSea,opensea.io
+14,金融,14541,Uniswap,uniswap.org
+14,金融,14542,中国人寿,chinalife.com.cn
+14,金融,14543,太平洋保险,cpic.com.cn
+14,金融,14544,微众银行,webank.com
+14,金融,14545,网商银行,mybank.cn
+14,金融,14546,中金公司,cicc.com
+14,金融,14547,中信建投,csc108.com
+14,金融,14548,海通证券,htsec.com
+14,金融,14549,国信证券,guosen.com.cn
+14,金融,14550,新华保险,newchinalife.com
+14,金融,14551,泰康,taikang.com
+14,金融,14552,友邦,aia.com.cn
+14,金融,14553,Zelle,zellepay.com
+14,金融,14554,Chime,chime.com
+14,金融,14555,Square,squareup.com
+14,金融,14556,Affirm,affirm.com
+15,AI应用,15500,ChatGPT,chatgpt.com openai.com oaistatic.com
+15,AI应用,15501,Claude,claude.ai anthropic.com
+15,AI应用,15502,Gemini,gemini.google.com bard.google.com
+15,AI应用,15503,Microsoft Copilot,copilot.microsoft.com copilot.com
+15,AI应用,15504,Perplexity,perplexity.ai
+15,AI应用,15505,Midjourney,midjourney.com
+15,AI应用,15506,Character.AI,character.ai
+15,AI应用,15507,Hugging Face,huggingface.co hf.co
+15,AI应用,15508,Grok,grok.com
+15,AI应用,15509,DeepSeek,deepseek.com deepseek.ai
+15,AI应用,15510,豆包,doubao.com
+15,AI应用,15511,Kimi,kimi.com moonshot.cn moonshot.ai
+15,AI应用,15512,通义千问,tongyi.aliyun.com tongyi.com
+15,AI应用,15513,文心一言,yiyan.baidu.com
+15,AI应用,15514,智谱清言,zhipuai.cn chatglm.cn
+15,AI应用,15515,MiniMax,minimaxi.com hailuoai.com
+15,AI应用,15516,讯飞星火,xinghuo.xfyun.cn
+15,AI应用,15517,腾讯元宝,yuanbao.tencent.com
+15,AI应用,15518,百川智能,baichuan-ai.com
+15,AI应用,15519,阶跃星辰,stepfun.com
+15,AI应用,15520,Mistral,mistral.ai
+15,AI应用,15521,Stability AI,stability.ai
+15,AI应用,15522,Runway,runwayml.com
+15,AI应用,15523,Suno,suno.com
+15,AI应用,15524,Udio,udio.com
+15,AI应用,15525,Poe,poe.com
+15,AI应用,15526,Groq,groq.com
+15,AI应用,15527,OpenRouter,openrouter.ai
+15,AI应用,15528,Ollama,ollama.com
+15,AI应用,15529,LM Studio,lmstudio.ai
+15,AI应用,15530,Cursor,cursor.com cursor.sh
+15,AI应用,15531,GitHub Copilot,copilot.github.com
+15,AI应用,15532,Meta AI,meta.ai
+15,AI应用,15533,Sora,sora.com
+15,AI应用,15534,Kling,klingai.com
+15,AI应用,15535,ElevenLabs,elevenlabs.io
+16,邮箱,16500,Gmail,mail.google.com gmail.com googlemail.com
+16,邮箱,16501,Outlook,outlook.com outlook.office.com outlook.live.com hotmail.com
+16,邮箱,16502,Proton Mail,protonmail.com
+16,邮箱,16503,QQ邮箱,mail.qq.com
+16,邮箱,16504,网易邮箱,mail.163.com mail.126.com
+16,邮箱,16505,Yahoo Mail,mail.yahoo.com
+16,邮箱,16506,Zoho Mail,zoho.com zohomail.com
+16,邮箱,16507,Mail.ru,mail.ru bk.ru inbox.ru
+16,邮箱,16508,GMX,gmx.com gmx.net
+16,邮箱,16509,腾讯企业邮箱,exmail.qq.com
+16,邮箱,16510,阿里邮箱,mail.aliyun.com
+16,邮箱,16511,Fastmail,fastmail.com
+16,邮箱,16512,AOL Mail,aol.com

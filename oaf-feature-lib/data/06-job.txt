@@ -1,0 +1,25 @@
+# 分类 6：招聘 / 职场
+@class|6|job|招聘
+
+6001|前程无忧|51job.com,51jobcdn.com
+6002|智联招聘|zhaopin.com
+6003|猎聘|liepin.com
+6006|领英|linkedin.com,licdn.com,lnkd.in
+6007|斗米|doumi.com
+6008|看准网|kanzhun.com
+6009|应届生求职|yingjiesheng.com
+6010|中华英才网|chinahr.com
+6011|拉勾网|lagou.com
+6012|大街网|dajie.com
+6013|BOSS直聘|zhipin.com,bosszhipin.com
+6500|脉脉|maimai.cn
+6501|Indeed|indeed.com,indeed.co.uk,indeed.ca,indeed.de,indeed.fr,indeed.co.in,indeed.com.au
+6502|Glassdoor|glassdoor.com
+6503|Monster|monster.com
+6504|Upwork|upwork.com
+6505|Fiverr|fiverr.com,fiverrcdn.com
+6506|实习僧|shixiseng.com
+6507|牛客网|nowcoder.com
+6508|LeetCode|leetcode.com,leetcode.cn
+6509|ZipRecruiter|ziprecruiter.com
+6510|Wellfound|wellfound.com

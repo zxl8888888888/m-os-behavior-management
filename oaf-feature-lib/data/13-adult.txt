@@ -1,0 +1,19 @@
+# 分类 13：成人内容（家长控制用）
+@class|13|adult|成人内容
+
+13500|Pornhub|pornhub.com,phncdn.com,pornhub.net
+13501|XVideos|xvideos.com,xvideos.es,xvideos-cdn.com
+13502|XNXX|xnxx.com,xnxx-cdn.com
+13503|xHamster|xhamster.com,xhcdn.com,xhamster.desi
+13504|RedTube|redtube.com,rdtcdn.com
+13505|YouPorn|youporn.com,ypncdn.com
+13506|OnlyFans|onlyfans.com
+13507|Chaturbate|chaturbate.com
+13508|Stripchat|stripchat.com
+13509|LiveJasmin|livejasmin.com
+13510|Brazzers|brazzers.com
+13511|BangBros|bangbros.com
+13512|nhentai|nhentai.net
+13513|Hanime|hanime.tv
+13514|91porn|91porn.com
+13515|草榴社区|t66y.com

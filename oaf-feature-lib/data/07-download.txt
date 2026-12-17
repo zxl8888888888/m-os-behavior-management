@@ -1,0 +1,63 @@
+# 分类 7：下载 / 应用商店 / 网盘 / 系统更新
+@class|7|download|下载
+
+# 下载工具与应用商店
+7001|迅雷|xunlei.com,xunlei.cn
+7002|App Store|apps.apple.com,itunes.apple.com
+7005|vivo应用商店|appstore.vivo.com.cn,apkappdefwsdl.vivo.com.cn
+7013|百度手机助手|shouji.baidu.com
+7020|Windows更新|update.microsoft.com,windowsupdate.com
+7021|华为应用市场|appgallery.huawei.com,dbankcdn.com,dbankcloud.cn
+7037|华军软件园|onlinedown.net
+7044|魅族应用商店|app.meizu.com,api-app.meizu.com
+7045|OPPO应用商店|heytapdownload.com
+7046|应用宝|cms.myapp.com,yyb.qq.com
+7047|小米应用商店|market.xiaomi.com
+7048|酷安|coolapk.com,adukwai.com
+7500|Google Play|play.google.com
+7501|Microsoft Store|apps.microsoft.com
+7502|三星应用商店|samsungapps.com
+7503|豌豆荚|wandoujia.com
+7504|360手机助手|zhushou.360.cn
+7522|腾讯软件中心|pc.qq.com,soft.qq.com
+7523|太平洋下载|dl.pconline.com.cn
+7524|ZOL软件下载|download.zol.com.cn
+7525|2345软件大全|soft.2345.com
+7526|天空下载|skycn.com
+7527|FileHippo|filehippo.com
+7528|Softpedia|softpedia.com
+7521|SourceForge|sourceforge.net
+
+# 网盘 / 云存储
+7007|天翼云盘|cloud.189.cn,ctyunapi.cn
+7008|腾讯微云|weiyun.com
+7009|坚果云|jianguoyun.com
+7010|蓝奏云|lanzou.com,lanzoui.com,lanzoux.com
+7011|华为云|cloud.huawei.com,hicloud.com,myhuaweicloud.cn
+7032|阿里云盘|aliyundrive.com,alipan.com
+7505|百度网盘|pan.baidu.com,baidupcs.com,pcs.baidu.com
+7506|夸克网盘|pan.quark.cn
+7507|115网盘|115.com,115cdn.com
+7508|城通网盘|ctfile.com
+7509|123云盘|123pan.com,123684.com
+7510|迅雷云盘|pan.xunlei.com
+7511|移动云盘|yun.139.com
+7512|联通云盘|pan.wo.cn
+7513|Dropbox|dropbox.com,dropboxstatic.com,dropboxusercontent.com
+7514|Google Drive|drive.google.com
+7515|OneDrive|onedrive.com,1drv.ms
+7516|iCloud|icloud.com,icloud-content.com
+7517|MEGA|mega.nz,mega.co.nz
+7518|MediaFire|mediafire.com
+7519|pCloud|pcloud.com
+7520|Box|box.com
+
+# 远程控制 / 系统工具（沿用官方分类）
+7030|向日葵|oray.com,oray.net
+7031|TeamViewer|teamviewer.com
+7038|360安全卫士|f.360.cn,wsm.360.cn
+7039|360软件管家|soft.360.cn
+7040|鲁大师|ludashi.com
+7043|腾讯电脑管家|gj.qq.com
+7054|AnyDesk|anydesk.com
+7055|WPS|wps.cn,wpscdn.cn,kdocs.cn,ksord.com,ksosoft.com

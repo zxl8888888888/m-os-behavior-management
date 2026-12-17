@@ -1,0 +1,15 @@
+{
+  "generated_at": "2026-12-08T13:48:41+08:00",
+  "version": "26.12.08",
+  "format": "v4.0",
+  "file": "feature.bin",
+  "size": 45907,
+  "sha256": "35510fdf74824200b57865299705ac37b18b0d0a5998704d3b938dc10f9bd865",
+  "plain_sha256": "e28683dc580057db65e61a2e4e75d07f65a3f746204dbc9deeb40867c7918ccd",
+  "plain_size": 45883,
+  "crc32": "cbbd8a3a",
+  "nonce": "785c3f507d7d0c4c",
+  "classes": 16,
+  "apps": 887,
+  "features": 1466
+}
